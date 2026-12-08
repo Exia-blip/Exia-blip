@@ -10,7 +10,7 @@
 
 </div>
 
-<a href="https://exia.de5.net/"><img src="assets/preview.webp" alt="Exia Blog 首页" width="100%"></a>
+<a href="https://exia.de5.net/"><img src="assets/preview.webp" alt="Exia 的博客 首页" width="100%"></a>
 
 <br>
 
